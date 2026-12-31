@@ -43,8 +43,11 @@
 ### 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Selampakk&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1322&title_color=00E5CC&icon_color=00E5CC" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Selampakk&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1322&title_color=00E5CC" />
+  <img src="https://streak-stats.demolab.com?user=Selampakk&theme=tokyonight&hide_border=true&background=0D1322&ring=00E5CC&fire=00E5CC&currStreakLabel=00E5CC" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Selampakk&bg_color=0D1322&color=00E5CC&line=00E5CC&point=FFFFFF&area=true&hide_border=true" alt="Aktivite Grafiği" />
 </p>
 
 ---
