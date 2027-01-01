@@ -1,4 +1,4 @@
-# Selçuk Dal
+# Selçuk
 
 **Polimer Malzeme Mühendisliği** &nbsp; / &nbsp; Yalova Üniversitesi
 
